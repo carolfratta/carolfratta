@@ -10,7 +10,7 @@ Analista de QA com atuação no ciclo completo de qualidade de software (STLC) e
 - 🤖 **Automação:** Playwright, Cypress, TypeScript, BDD (Gherkin), CI/CD com GitHub Actions
 - 🔗 **APIs e dados:** REST, JSON, Postman, Insomnia, SQL/MySQL
 - 📋 **Gestão:** Scrum, Kanban, Jira, ClickUp, critérios de aceite, gestão de defeitos
-- 💳 **Domínio:** Pix, cartão de crédito, boleto, checkout, splits, estornos, chargebacks e saques
+- 💳 **Domínio:** plataformas de pagamentos digitais de ponta a ponta: checkout, meios de pagamento (Pix, Pix Automático, cartão de crédito e boleto), onboarding e cadastro de usuários, KYC e validação de identidade, dashboards, gestão de riscos financeiros, splits, estornos, chargebacks e saques
 
 ## 🚀 Projetos
 

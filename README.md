@@ -1,0 +1,24 @@
+# Olá, eu sou a Caroline Fratta 👋
+
+**Analista de QA** · Testes Manuais, API e Automação · Campinas, SP
+
+Analista de QA com atuação no ciclo completo de qualidade de software (STLC) em ambientes ágeis, especializada em plataformas de pagamentos digitais. Foco em prevenção de defeitos (shift-left), validação de fluxos críticos ponta a ponta e automação de testes assistida por IA.
+
+## 🧪 Competências
+
+- 🔍 **Testes:** funcionais, regressivos, exploratórios, smoke, E2E, integração e API
+- 🤖 **Automação:** Playwright, Cypress, TypeScript, BDD (Gherkin), CI/CD com GitHub Actions
+- 🔗 **APIs e dados:** REST, JSON, Postman, Insomnia, SQL/MySQL
+- 📋 **Gestão:** Scrum, Kanban, Jira, ClickUp, critérios de aceite, gestão de defeitos
+- 💳 **Domínio:** Pix, cartão de crédito, boleto, checkout, splits, estornos, chargebacks e saques
+
+## 🚀 Projetos
+
+| Projeto | Escopo |
+|---|---|
+| [mentoria-cypress-web](https://github.com/carolfratta/mentoria-cypress-web) | Automação E2E com Cypress, Page Object Model, Faker, testes responsivos e CI |
+| [mentoria-cypress-api](https://github.com/carolfratta/mentoria-cypress-api) | Automação de API REST com Cypress, CRUD, autenticação, cenários negativos e CI |
+
+## 📫 Contato
+
+💼 [LinkedIn](https://www.linkedin.com/in/caroline-fratta/)

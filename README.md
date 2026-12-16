@@ -16,6 +16,7 @@ Analista de QA com atuação no ciclo completo de qualidade de software (STLC) e
 
 | Projeto | Escopo |
 |---|---|
+| ⭐ [payments-automation](https://github.com/carolfratta/payments-automation) | Automação de API e E2E com Playwright e TypeScript em pagamentos: Pix, cartão, boleto, assinaturas, split, saques, antifraude, idempotência, estornos e checkout em etapas. 180 testes, JSON Schema e CI |
 | [mentoria-cypress-web](https://github.com/carolfratta/mentoria-cypress-web) | Automação E2E com Cypress, Page Object Model, Faker, testes responsivos e CI |
 | [mentoria-cypress-api](https://github.com/carolfratta/mentoria-cypress-api) | Automação de API REST com Cypress, CRUD, autenticação, cenários negativos e CI |
 
